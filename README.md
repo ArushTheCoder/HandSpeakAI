@@ -15,4 +15,4 @@ Algorithm:
 
 K-Nearest Neighbors (KNN) - Classification algorithm (k=3)
 Euclidean Distance - Feature similarity calculation
-# hailo
+# HandSpeakAI - all rights reserved.
